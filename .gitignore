@@ -34,3 +34,5 @@ local.settings.json
 *.swp
 .DS_Store
 Thumbs.db
+
+.python_packages
