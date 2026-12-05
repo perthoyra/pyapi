@@ -4,7 +4,11 @@
 # https://docs.microsoft.com/azure/devops/pipelines/languages/python
 
 trigger:
-- dev
+  branches:
+    include:
+    - dev
+    exclude:
+    - main
 
 pool:
   vmImage: ubuntu-latest
