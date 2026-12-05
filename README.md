@@ -4,6 +4,8 @@ A small HTTP API that lists products, calculates the total price for a selected 
 
 The API was first written in Go; this is a conversion with the same rules and, as far as possible, the same error messages. The repository folder is still called `goapi`. Since the conversion, "articles" are called "products": `GET /api/articles` is now `GET /api/products`, the request field `articleId` is now `productId`, and error messages say `product` instead of `article`. Clients of the old names have to be updated.
 
+
+
 ## Getting started
 
 Requires:
